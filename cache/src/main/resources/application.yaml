@@ -1,0 +1,6 @@
+app:
+  cache:
+    size: 1000
+    eviction-frequency-cron: "0 0 * * * ?"
+    evictStrategy:
+      ttl: 10_000_000
